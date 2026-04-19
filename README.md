@@ -1,7 +1,9 @@
 ## **Enhanced PyRAMA: Ramachandran Plot Generator**
 Python3 implementation of the Ramachandran plot. 
 
-This is a new version of old PyRAMA which could process complexs with multiple chains, for my own ICA work. You could check each chain, with outliear report now. So now we can easily generate a clear ramachandran plot for chains.
+NOTICE: THIS CORE CHANGED HAS BEEN MERGED TO MAIN FORK! 
+
+This is a update version of PyRAMA which could process complexs with multiple chains. You could check each chain, with outliear report now. So now we can easily generate a clear ramachandran plot for chains.
 
 Example: one of the chains of a complex:
 
